@@ -8,6 +8,7 @@ this is my first git document !! and, it's start to record my kube-life
 來吧...回到我的問題...為什麼Worker Node 都是NotReady的..
 
 使用 kubectl describe nodes node01 ，
+CNI 用的是Flannel ， 但狀態是 False ( NetworkUnavailable )
 在MemoryPressure、DiskPressure、PIDPressure，出現 NodeStatusUnknown   Kubelet stopped posting node status.
 ![](https://github.com/NormanTW/kubernetesLearning/blob/main/2020-10-29_172746.png)
 
