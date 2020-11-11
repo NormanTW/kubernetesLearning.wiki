@@ -1,28 +1,3 @@
-						<ul class="metadata page-metadata" data-bi-name="page info" lang="en-us" dir="ltr">
-							<li>
-								<time class="" data-article-date="" aria-label="Article review date" datetime="2019-07-15T00:00:00.000Z" data-article-date-source="ms.date">07/15/2019</time>
-							</li>
-									<li class="readingTime">3 minutes to read</li>
-								<li class="contributors-holder">
-										<a href="https://github.com/MicrosoftDocs/data-integration/blob/master/data-integration/gateway/service-gateway-proxy.md" title="6 Contributors" aria-label="6 Contributors">
-									<ul class="contributors" data-bi-name="contributors" aria-hidden="true">
-												<li><img src="https://github.com/arthiriyer.png?size=32" data-src="https://github.com/arthiriyer.png?size=32" role="presentation"></li>
-												<li><img src="https://github.com/KumarVivek.png?size=32" data-src="https://github.com/KumarVivek.png?size=32" role="presentation"></li>
-												<li><img src="https://github.com/DougKlopfenstein.png?size=32" data-src="https://github.com/DougKlopfenstein.png?size=32" role="presentation"></li>
-												<li><img src="https://github.com/mgblythe.png?size=32" data-src="https://github.com/mgblythe.png?size=32" role="presentation"></li>
-												<li><img src="https://github.com/paulth1.png?size=32" data-src="https://github.com/paulth1.png?size=32" role="presentation"></li>
-										<li><span class="is-size-extra-small has-text-subtle">+1</span></li>
-									</ul>
-										</a>
-								</li>
-						</ul>
-
-						<nav id="center-doc-outline" class="doc-outline is-hidden-desktop" data-bi-name="intopic toc" role="navigation" aria-label="Article Outline">
-							<h3>In this article</h3>
-						<ol><li><a href="#configure-proxy-settings">Configure proxy settings</a></li><li><a href="#change-the-gateway-service-account-to-a-domain-user">Change the gateway service account to a domain user</a></li><li><a href="#next-steps">Next steps</a></li></ol></nav>
-
-						<!-- <content> -->
-							<p>Your work environment might require that you go through a proxy to access the internet. This could prevent the Microsoft on-premises data gateway from connecting to the service.</p>
 <p>The following post on superuser.com discusses how you can try to determine if you have a proxy on your network:
 <a href="https://superuser.com/questions/346372/how-do-i-know-what-proxy-server-im-using" data-linktype="external">How do I know what proxy server I'm using? (SuperUser.com)</a>.</p>
 <p>Although most gateway configuration settings can be changed by using the on-premises data gateway app, proxy information is configured within a .NET configuration file. The location and file names are different, depending on the gateway you're using.</p>
